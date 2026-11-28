@@ -1,8 +1,9 @@
-<?xml version="1.0" encoding="Shift_JIS" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
 
-<OperationHistory version="5.0.2">
+<OperationHistory version="6.4.0">
   <basicData>
     <developer>(developer's name)</developer>
+    <shaHash>(SHA-256 hash calculated from the content of this history file)</shaHash>
   </basicData>
 
   <operations>   <!-- children of an operations-element: a sequence of the following elements -->
