@@ -3,8 +3,9 @@
     version CDATA #REQUIRED
 >
 
-<!ELEMENT basicData (developer)>
+<!ELEMENT basicData (developer, shaHash)>
 <!ELEMENT developer (#PCDATA)>
+<!ELEMENT shaHash (#PCDATA)>
 
 <!ELEMENT operations (
     normalOperation |
